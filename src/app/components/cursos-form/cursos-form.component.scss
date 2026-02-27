@@ -1,0 +1,68 @@
+/* CONTENEDOR GENERAL */
+:host {
+  display: block;
+  font-family: Arial, sans-serif;
+}
+
+/* TÍTULO */
+h2 {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+/* CONTENEDOR DEL FORM */
+div {
+  width: 350px;
+  margin: 10px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* LABEL */
+label {
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #34495e;
+}
+
+/* INPUT Y SELECT */
+input,
+select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+/* EFECTO AL HACER CLICK */
+input:focus,
+select:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+}
+
+/* BOTÓN CENTRADO */
+button {
+  display: block;
+  margin: 20px auto;   /* Esto lo centra */
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1976d2;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* HOVER */
+button:hover {
+  background-color: #125aa0;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}

@@ -1,0 +1,22 @@
+<h2>Registrar Curso</h2>
+
+<div>
+  <label>Nombre:</label>
+  <input type="text" [(ngModel)]="nombre" name="nombre">
+</div>
+
+<div>
+  <label>Duración:</label>
+  <input type="number" [(ngModel)]="duracion" name="duracion">
+</div>
+
+<div>
+  <label>Nivel:</label>
+  <select [(ngModel)]="nivel" name="nivel">
+    <option value="Basico">Basico</option>
+    <option value="Intermedio">Intermedio</option>
+    <option value="Avanzado">Avanzado</option>
+  </select>
+</div>
+
+<button (click)="guardarCurso()">Guardar</button>

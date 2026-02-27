@@ -1,0 +1,34 @@
+<div>
+
+    <h2>Lista de Cursos</h2>
+
+    <table border="1">
+
+        <tr>
+            <th>Nombre</th>
+            <th>Duración</th>
+            <th>Nivel</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+
+        <tr *ngFor="let curso of cursos; let i = index">
+            <td>{{ curso.nombre }}</td>
+            <td>{{ curso.duracion }}</td>
+            <td>{{ curso.nivel }}</td>
+            <td>
+                <span class="estado">
+                    <span class="circulo" [ngClass]="curso.estado === 'Activo' ? 'verde' : 'rojo'">
+                    </span>
+                    {{ curso.estado }}
+                </span>
+            </td>
+            <td>
+                <button (click)="cambiarEstado(curso.id)">Cambiar</button>
+                <button (click)="delete(i)">Eliminar</button>
+            </td>
+        </tr>
+
+    </table>
+
+</div>
